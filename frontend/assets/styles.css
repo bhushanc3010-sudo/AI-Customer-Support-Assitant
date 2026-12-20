@@ -1,0 +1,140 @@
+/* Modern SaaS UI theme for AI-Powered Customer Support Assistant */
+
+.block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 2.5rem;
+    max-width: 1220px;
+}
+
+/* Hero Banner */
+.hero-banner {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #2563eb 100%);
+    color: #ffffff;
+    padding: 1.6rem 2rem;
+    border-radius: 16px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.25);
+}
+
+.hero-banner h1 {
+    margin: 0;
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+}
+
+.hero-banner p {
+    margin: 0.4rem 0 0 0;
+    font-size: 0.96rem;
+    color: #dbeafe;
+}
+
+.hero-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    color: #ffffff;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+/* KPI Cards */
+.kpi-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 1rem 1.15rem;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    margin-bottom: 0.75rem;
+}
+
+.kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+}
+
+.kpi-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748b;
+}
+
+.kpi-value {
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-top: 0.25rem;
+}
+
+/* Pill Badges */
+.pill {
+    display: inline-block;
+    padding: 0.18rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.pill-open { background: #dbeafe; color: #1d4ed8; }
+.pill-assigned { background: #e0e7ff; color: #4338ca; }
+.pill-in_progress { background: #fef3c7; color: #b45309; }
+.pill-pending { background: #ffedd5; color: #c2410c; }
+.pill-resolved { background: #dcfce7; color: #15803d; }
+.pill-closed { background: #f1f5f9; color: #475569; }
+.pill-escalated { background: #fee2e2; color: #b91c1c; }
+
+.pill-low { background: #f1f5f9; color: #475569; }
+.pill-medium { background: #dbeafe; color: #1d4ed8; }
+.pill-high { background: #ffedd5; color: #c2410c; }
+.pill-critical { background: #fee2e2; color: #b91c1c; }
+
+/* Feature Box on Auth Page */
+.feature-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1rem 1.1rem;
+    margin-bottom: 0.75rem;
+}
+
+.feature-card h4 {
+    margin: 0 0 0.25rem 0;
+    font-size: 0.98rem;
+    color: #0f172a;
+}
+
+.feature-card p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #475569;
+}
+
+/* Sidebar User Card */
+.sidebar-user {
+    background: #f1f5f9;
+    border-radius: 12px;
+    padding: 0.85rem 1rem;
+    margin-bottom: 1rem;
+    border: 1px solid #e2e8f0;
+}
+
+.sidebar-user-name {
+    font-weight: 700;
+    font-size: 1rem;
+    color: #0f172a;
+}
+
+.sidebar-user-role {
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: #2563eb;
+    margin-top: 0.15rem;
+}

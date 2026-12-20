@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Testing & Logs
+.pytest_cache/
+.coverage
+htmlcov/
+logs/*.log
+
+# Uploaded Knowledge Base Files (keep sample_documents/)
+knowledge_base/uploads/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

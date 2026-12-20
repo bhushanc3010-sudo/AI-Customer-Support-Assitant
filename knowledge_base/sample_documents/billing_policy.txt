@@ -1,0 +1,5 @@
+BILLING AND REFUND POLICY
+
+1. Accepted Payment Methods: Visa, Mastercard, American Express, and bank transfers for annual plans.
+2. Refund Window: Customers may request a full refund within 14 days of initial purchase if fewer than 100 support tickets were processed.
+3. Invoices: Monthly PDF invoices are automatically generated on the 1st of each month under Account Settings > Billing.
